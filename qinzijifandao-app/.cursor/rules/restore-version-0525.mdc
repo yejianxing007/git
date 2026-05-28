@@ -1,0 +1,17 @@
+---
+description: 用户要求恢复 0525 版本快照时的操作说明
+globs:
+alwaysApply: false
+---
+
+# 恢复 0525 版本
+
+当用户说 **恢复0525**、**回到0525**、**0525版本** 时：
+
+1. 阅读 `docs/versions/0525.md`
+2. 用 Git 将应用代码恢复为标签 `0525` 的提交（不要覆盖 `.env`、`.env.development`）
+3. 推荐命令：`git checkout 0525 -- src/ docs/ package.json project.config.json config/ tailwind.config.js postcss.config.js babel.config.js`（按实际需要调整路径）
+4. 恢复后运行 `pnpm build:weapp` 确认编译通过
+5. 向用户说明：已回到 0525 基线；若之后有未提交的 UI 改版会丢失，需从 Git 历史或新标签找回
+
+不要在未获用户明确要求时对 `master` 执行 `reset --hard`。

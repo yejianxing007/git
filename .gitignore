@@ -1,0 +1,21 @@
+# Local environment files
+**/.env
+**/.env.*
+
+# Dependencies and local virtual environments
+**/node_modules/
+**/.venv/
+**/venv/
+
+# Common build/cache outputs
+**/dist/
+**/build/
+**/.cache/
+**/__pycache__/
+
+# Windows reserved device name that Git cannot index on Windows
+**/nul
+
+# Embedded Git repository; add separately or convert intentionally if needed
+app-bhb28fhqaght/
+亲子积分岛/

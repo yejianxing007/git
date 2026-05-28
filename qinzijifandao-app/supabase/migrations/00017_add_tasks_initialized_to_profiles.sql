@@ -1,0 +1,1 @@
+ALTER TABLE public.profiles ADD COLUMN IF NOT EXISTS tasks_initialized boolean NOT NULL DEFAULT false;

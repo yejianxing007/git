@@ -1,0 +1,8 @@
+{
+  "appId": "com.qinzijifandao.app",
+  "appName": "亲子积分岛",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  }
+}

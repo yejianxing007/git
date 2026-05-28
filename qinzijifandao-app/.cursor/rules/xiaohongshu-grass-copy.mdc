@@ -1,0 +1,38 @@
+---
+description: 撰写小红书种草软文（游骋打卡/亲子积分岛）时遵循 30 分钟工作流与产品事实
+globs: docs/xhs/**,docs/xhs-30min-workflow.md
+alwaysApply: false
+---
+
+# 小红书种草文案规则
+
+用户要求写小红书笔记、种草文、软文、发布文案时，按本规则执行。
+
+## 必读文件
+
+1. `docs/xhs-30min-workflow.md` — 30 分钟流程与三轮润色
+2. `docs/xhs/product-facts.md` — **唯一**功能事实来源，禁止编造未列能力
+
+需要核对界面细节时，可 `@` `docs/prd.md` 或 `src/pages/checkin`、`src/pages/manage`、`src/pages/report-detail`。
+
+## 输出格式（默认一次给全）
+
+- 标题 ×3（≤20 字，可含 1 个 emoji）
+- 封面 1 行（≤12 字）
+- 正文 600–900 字：痛点 → 方法 → 真实功能体验 → 温和引导
+- 配图 6 张清单（对应 App 页面）
+- 评论区置顶 1 条（可选）
+
+## 硬性禁止
+
+- 畅玩卡、打卡满分才能兑游戏时间
+- 保证成绩/治愈拖拉、贬损竞品
+- 虚假小程序直达链接；引导仅用 **微信搜：游骋打卡**
+
+## 文风
+
+口语化、家长第一人称、段落短（≤3 行）、emoji 小标题；删「强烈推荐」「必下载」等硬广词。
+
+## 存稿
+
+完稿建议写入 `docs/xhs/YYYY-MM-DD-选题.md`，可复制 `docs/xhs/_template.md`。

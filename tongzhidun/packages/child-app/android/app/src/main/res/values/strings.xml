@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">童之盾孩子端</string>
+    <string name="amap_android_key"></string>
+    <string name="accessibility_service_description">童之盾使用无障碍服务监控应用使用情况，帮助家长管理孩子的屏幕时间。</string>
+</resources>

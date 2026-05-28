@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(wsl --install -d Ubuntu)",
+      "Bash(mongosh --eval \"db.version\\(\\)\")"
+    ]
+  }
+}

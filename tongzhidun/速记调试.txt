@@ -1,0 +1,21 @@
+以后真机调试速记
+npm run backend:dev
+npm run parent:start          # 已在跑可跳过
+$env:ANDROID_SERIAL="10AF1R00GU002T7"
+npm run parent:reverse        # 8081 + 3000
+插拔 USB 后记得再执行一次 parent:reverse。
+
+
+4. 联调
+npm run backend:dev
+npm run child:start
+
+npm run child:reverse -- 10AF1R00GU002T7
+npm run child:reverse
+npm run child:android（安装）
+
+npm run parent:reverse -- 10AF1R00GU002T7
+
+$env:ANDROID_SERIAL="10AF1R00GU002T7"; npm run child:android
+npm run parent:reverse -- emulator-5554
+# 家长端若已装过，Reload 即可；否则 npm run parent:android

@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">童之盾家长端</string>
+    <!-- 实际值由 build.gradle resValue 从 .env 注入，此处为 Gradle 未运行时的占位 -->
+    <string name="amap_android_key"></string>
+    <string name="google_maps_key"></string>
+    <string name="baidu_android_key"></string>
+</resources>
